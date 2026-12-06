@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
-export type TaskType = 'Study' | 'Sport' | 'Socialize' | 'Dishes' | 'Reading' | 'Healthy Eating' | 'Hydrate' | 'Wake Up' | 'Coding' | 'Outdoors';
+export type TaskType = 'Study' | 'Sport' | 'Socialize' | 'Dishes' | 'Reading' | 'Healthy Eating' | 'Hydrate' | 'Wake Up' | 'Outdoors';
 
 export interface User {
   id: string;

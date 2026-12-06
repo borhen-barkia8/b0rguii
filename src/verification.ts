@@ -47,11 +47,6 @@ export const VerificationMethods: Record<TaskType, VerificationMethod> = {
     successCriteria: "Show yourself out of the sleep pod.",
     randomRequirement: "Make a 'V' sign with your fingers over your eyes."
   },
-  Coding: {
-    description: "Logic structure assembly.",
-    successCriteria: "Show your IDE with active code.",
-    randomRequirement: "Rest your chin on your palm while looking at the screen."
-  },
   Outdoors: {
     description: "Atmospheric exposure session.",
     successCriteria: "Show natural light and vegetation.",
