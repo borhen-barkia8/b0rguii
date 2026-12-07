@@ -3,5 +3,8 @@
   "description": "A high-tech industrial horror discipline tracker where an AI overlord named b0rguii monitors your compliance through random verification gestures and credit-based betting.",
   "requestFramePermissions": [
     "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
   ]
 }
