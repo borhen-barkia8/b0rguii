@@ -110,7 +110,7 @@ const HorizontalConduit = () => (
   </div>
 );
 
-/* Strict crimson-red and glowing light-blue phosphor mood styling for the speech screen */
+/* Strict glowing phosphor-white and glowing crimson-red mood styling for the speech screen */
 const SPEECH_MOOD_STYLES: Record<
   SpeechMoodVariant,
   {
@@ -127,7 +127,7 @@ const SPEECH_MOOD_STYLES: Record<
       'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(255, 42, 57, 0.16) 0%, rgba(255, 24, 42, 0.04) 68%, transparent 100%)',
     cavityBorder: 'ring-1 ring-inset ring-accent/35',
     sweepClass: 'crt-sweep-bar-alert',
-    text: 'text-[#ff3b47] drop-shadow-[0_0_12px_rgba(255,42,57,0.5)]',
+    text: 'text-[#ff3b47] drop-shadow-[0_0_12px_rgba(255,42,57,0.58)]',
   },
   annoyed: {
     chassis: 'border-accent/42',
@@ -135,54 +135,54 @@ const SPEECH_MOOD_STYLES: Record<
       'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(255, 42, 57, 0.11) 0%, transparent 72%)',
     cavityBorder: 'ring-1 ring-inset ring-accent/26',
     sweepClass: 'crt-sweep-bar-alert',
-    text: 'text-[#ff5762] drop-shadow-[0_0_10px_rgba(255,42,57,0.38)]',
+    text: 'text-[#ff5762] drop-shadow-[0_0_10px_rgba(255,42,57,0.44)]',
   },
   pass: {
-    chassis: 'border-sky-300/45',
+    chassis: 'border-primary/45',
     cavityGlow:
-      'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(125, 211, 252, 0.13) 0%, transparent 72%)',
-    cavityBorder: 'ring-1 ring-inset ring-sky-300/28',
+      'radial-gradient(ellipse 80% 95% at 50% 50%, color-mix(in srgb, var(--color-primary) 13%, transparent) 0%, transparent 72%)',
+    cavityBorder: 'ring-1 ring-inset ring-primary/28',
     sweepClass: '',
-    text: 'text-sky-100 drop-shadow-[0_0_12px_rgba(125,211,252,0.55)]',
+    text: 'text-primary drop-shadow-[0_0_12px_color-mix(in_srgb,var(--color-primary)_54%,transparent)]',
   },
   surprised: {
-    chassis: 'border-sky-200/55',
+    chassis: 'border-primary/55',
     cavityGlow:
-      'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(186, 230, 253, 0.16) 0%, transparent 72%)',
-    cavityBorder: 'ring-1 ring-inset ring-sky-200/35',
+      'radial-gradient(ellipse 80% 95% at 50% 50%, color-mix(in srgb, var(--color-primary) 16%, transparent) 0%, transparent 72%)',
+    cavityBorder: 'ring-1 ring-inset ring-primary/35',
     sweepClass: '',
-    text: 'text-sky-100 drop-shadow-[0_0_16px_rgba(186,230,253,0.68)]',
+    text: 'text-primary drop-shadow-[0_0_14px_color-mix(in_srgb,var(--color-primary)_64%,transparent)]',
   },
   judge: {
-    chassis: 'border-sky-300/38',
+    chassis: 'border-primary/38',
     cavityGlow:
-      'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(125, 211, 252, 0.11) 0%, transparent 72%)',
-    cavityBorder: 'ring-1 ring-inset ring-sky-300/24',
+      'radial-gradient(ellipse 80% 95% at 50% 50%, color-mix(in srgb, var(--color-primary) 10%, transparent) 0%, transparent 72%)',
+    cavityBorder: 'ring-1 ring-inset ring-primary/24',
     sweepClass: '',
-    text: 'text-sky-200 drop-shadow-[0_0_12px_rgba(125,211,252,0.46)]',
+    text: 'text-primary drop-shadow-[0_0_11px_color-mix(in_srgb,var(--color-primary)_46%,transparent)]',
   },
   watch: {
-    chassis: 'border-sky-300/34',
+    chassis: 'border-primary/34',
     cavityGlow:
-      'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(125, 211, 252, 0.1) 0%, transparent 72%)',
-    cavityBorder: 'ring-1 ring-inset ring-sky-300/22',
+      'radial-gradient(ellipse 80% 95% at 50% 50%, color-mix(in srgb, var(--color-primary) 9%, transparent) 0%, transparent 72%)',
+    cavityBorder: 'ring-1 ring-inset ring-primary/22',
     sweepClass: '',
-    text: 'text-sky-200 drop-shadow-[0_0_11px_rgba(125,211,252,0.42)]',
+    text: 'text-primary drop-shadow-[0_0_10px_color-mix(in_srgb,var(--color-primary)_44%,transparent)]',
   },
   sleep: {
-    chassis: 'border-primary/16',
+    chassis: 'border-primary/18',
     cavityGlow: 'none',
     cavityBorder: '',
     sweepClass: '',
     text: 'text-dim',
   },
   idle: {
-    chassis: 'border-sky-300/30',
+    chassis: 'border-primary/32',
     cavityGlow:
-      'radial-gradient(ellipse 80% 95% at 50% 50%, rgba(125, 211, 252, 0.09) 0%, transparent 72%)',
-    cavityBorder: 'ring-1 ring-inset ring-sky-300/18',
+      'radial-gradient(ellipse 80% 95% at 50% 50%, color-mix(in srgb, var(--color-primary) 9%, transparent) 0%, transparent 72%)',
+    cavityBorder: 'ring-1 ring-inset ring-primary/18',
     sweepClass: '',
-    text: 'text-sky-200 drop-shadow-[0_0_11px_rgba(125,211,252,0.42)]',
+    text: 'text-primary drop-shadow-[0_0_10px_color-mix(in_srgb,var(--color-primary)_46%,transparent)]',
   },
 };
 
